@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Expenses chart component</title>
+  </head>
+  <body>
+    <section role="region" aria-labelledby="section-heading">
+      <h1 id="section-heading" class="visually-hidden">
+        Expenses chart component
+      </h1>
+      <div class="component-wrapper">
+        <div class="component-header">
+          <div class="user-balance">
+            <p>My balance</p>
+            <span class="balance-amount">$921.48</span>
+          </div>
+          <img
+            src="./images/logo.svg"
+            class="logo"
+            alt="Expenses chart component logo"
+          />
+        </div>
+        <div class="component-main">
+          <span class="component-heading">Spending - Last 7 days</span>
+          <ul id="data-list"></ul>
+          <div class="separator"></div>
+          <span>Total this month</span>
+          <div class="monthly-spent">
+            <span class="total-amount">$478.33</span>
+            <div class="percentage-change">
+              <span class="percentage">+2.4%</span>
+              <span>from last month</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script src="./expenses.js"></script>
+  </body>
+</html>
